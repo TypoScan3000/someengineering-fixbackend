@@ -81,7 +81,7 @@ class CloudAccountRead(BaseModel):
     privileged: bool = Field(description="If privileged, the account can do some administrative tasks")
     last_scan_started_at: Optional[datetime] = Field(description="The time when the last scan started")
     last_scan_finished_at: Optional[datetime] = Field(description="The time when the last scan finished")
-    cf_stack_version: Optional[int] = Field(description="The version of the corresponting CF stack")
+    cf_stack_version: Optional[int] = Field(description="The version of the corresponding CF stack")
     errors: Optional[int] = Field(description="Number of errors during the last scan")
 
     @staticmethod

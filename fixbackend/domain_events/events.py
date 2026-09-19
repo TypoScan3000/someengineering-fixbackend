@@ -175,7 +175,7 @@ class CloudAccountActiveToggled(Event):
 @frozen
 class CloudAccountScanToggled(Event):
     """
-    This event is emitted when a cloud account is maarked active/non-active for scanning vulnerabilities.
+    This event is emitted when a cloud account is marked active/non-active for scanning vulnerabilities.
     """
 
     kind: ClassVar[str] = "cloud_account_scan_toggled"
